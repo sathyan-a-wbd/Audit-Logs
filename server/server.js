@@ -6,7 +6,7 @@ const express = require("express");
 
 app.use(
   cors({
-    origin: ["https://audit-log-manager.netlify.app/", "http://localhost:5173"],
+    origin: ["https://audit-log-manager.netlify.app", "http://localhost:5173"],
   }),
 );
 
@@ -21,8 +21,6 @@ app.use(
     limit: "50mb",
   }),
 );
-
-app.use(cors());
 
 connectDB();
 
