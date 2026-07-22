@@ -4,7 +4,11 @@ require("dotenv").config();
 
 const express = require("express");
 
-const cors = require("cors");
+app.use(
+  cors({
+    origin: ["https://audit-log-manager.netlify.app/", "http://localhost:5173"],
+  }),
+);
 
 const connectDB = require("./src/config/db");
 
