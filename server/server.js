@@ -5,15 +5,16 @@ require("dotenv").config();
 const express = require("express");
 
 const connectDB = require("./src/config/db");
+
+const logsRoutes = require("./src/routes/logs.route");
+const cors = require("cors");
+
+const app = express();
 app.use(
   cors({
     origin: ["https://audit-log-manager.netlify.app", "http://localhost:5173"],
   }),
 );
-
-const logsRoutes = require("./src/routes/logs.route");
-
-const app = express();
 
 app.use(
   express.json({
