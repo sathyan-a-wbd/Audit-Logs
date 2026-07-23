@@ -61,11 +61,13 @@ client/
 │   └── App.jsx
 
 server/
-├── controllers/
-├── models/
-├── routes/
-├── config/
+├── src/
+  ├── controllers/
+  ├── models/
+  ├── routes/
+  ├── config/
 └── server.js
+└── app.js
 ```
 
 ---
