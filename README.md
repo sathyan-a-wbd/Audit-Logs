@@ -212,7 +212,11 @@ Request Body:
 - Advanced date-range filtering
 
 ---
+## Deployment links
 
+Audit Logs Manager: https://audit-log-manager.netlify.app/
+
+---
 ## Author
 
 Sathyan A
